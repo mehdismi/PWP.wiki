@@ -5,39 +5,39 @@ The design follows a relational schema with three main tables: CustomUser, Scan,
 
 ### CustomUser:
 
-Name | Type | Restrictions / Values | Description | Characteristics | Links
+Name | Type | Restrictions / Values | Description | Characteristics 
 -- | -- | -- | -- | -- | --
-id | Integer | Auto increment | Unique user ID | Primary key | —
-username | CharField | Required, Unique | Login username | Used for authentication | —
-password | CharField | Required | Encrypted password | Stored as Django hash | —
-first_name | CharField | Optional, max 150 | User’s first name | — | —
-last_name | CharField | Optional, max 150 | User’s last name | — | —
-email | EmailField | Optional | User email | Can be used for communication | —
+id | Integer | Auto increment | Unique user ID | Primary key | 
+username | CharField | Required, Unique | Login username | Used for authentication | 
+password | CharField | Required | Encrypted password | Stored as Django hash | 
+first_name | CharField | Optional, max 150 | User’s first name | — | 
+last_name | CharField | Optional, max 150 | User’s last name | — | 
+email | EmailField | Optional | User email | Can be used for communication | 
 
 
 ### Scan:
-Name | Type | Restrictions / Values | Description | Characteristics | Links
+Name | Type | Restrictions / Values | Description | Characteristics |
 -- | -- | -- | -- | -- | --
-id | Integer | Auto increment | Unique scan ID | Primary key | —
+id | Integer | Auto increment | Unique scan ID | Primary key | 
 user | ForeignKey | FK → CustomUser | Owner of the scan | on_delete=CASCADE | Links to CustomUser
-name | CharField | Required, max 255 | Title of the scan | — | —
-description | TextField | Optional | Additional scan description | — | —
-target | CharField | Required, max 255 | Target IP / range / domain | — | —
-scan_type | CharField | Choices: host_discovery, open_ports, os_services | Type of scan to perform | — | —
-status | CharField | Choices: pending, running, completed, failed | Current scan status | Default = pending | —
-result | JSONField | Optional | Parsed Nmap scan results | Can be null or blank | —
-created_at | DateTime | auto_now_add | Timestamp of scan creation | — | —
-updated_at | DateTime | auto_now | Last modification timestamp | — | —
-progress | Integer | Default=0 | Scan progress percentage (0–100) | — | —
-pid | Integer | Optional | Process ID of scan execution | Can be null or blank | —
+name | CharField | Required, max 255 | Title of the scan | — | 
+description | TextField | Optional | Additional scan description | — | 
+target | CharField | Required, max 255 | Target IP / range / domain | — | 
+scan_type | CharField | Choices: host_discovery, open_ports, os_services | Type of scan to perform | — | 
+status | CharField | Choices: pending, running, completed, failed | Current scan status | Default = pending | 
+result | JSONField | Optional | Parsed Nmap scan results | Can be null or blank | 
+created_at | DateTime | auto_now_add | Timestamp of scan creation | — | 
+updated_at | DateTime | auto_now | Last modification timestamp | — | 
+progress | Integer | Default=0 | Scan progress percentage (0–100) | — | 
+pid | Integer | Optional | Process ID of scan execution | Can be null or blank | 
 
 ### ActivityLog:
-Name | Type | Restrictions / Values | Description | Characteristics | Links
+Name | Type | Restrictions / Values | Description | Characteristics |
 -- | -- | -- | -- | -- | --
-id | Integer | Auto increment | Unique log ID | Primary key | —
+id | Integer | Auto increment | Unique log ID | Primary key | 
 user | ForeignKey | FK → CustomUser | User performing the action | on_delete=CASCADE | Links to CustomUser
-action | CharField | Required, max 255 | Description of the action | — | —
-timestamp | DateTime | auto_now_add | When the action occurred | — | —
+action | CharField | Required, max 255 | Description of the action | — | 
+timestamp | DateTime | auto_now_add | When the action occurred | — | 
 
 ### Relationships
 
