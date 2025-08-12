@@ -5,7 +5,7 @@ The design follows a relational schema with three main tables: CustomUser, Scan,
 
 ### CustomUser:
 
-Name | Type | Restrictions / Values | Description | Characteristics 
+Name | Type | Restrictions / Values | Description | Characteristics |
 -- | -- | -- | -- | -- | --
 id | Integer | Auto increment | Unique user ID | Primary key | 
 username | CharField | Required, Unique | Login username | Used for authentication | 
