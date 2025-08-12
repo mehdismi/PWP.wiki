@@ -3,10 +3,6 @@
 The Network Scanner uses PostgreSQL as its database, managed via Django ORM.
 The design follows a relational schema with three main tables: CustomUser, Scan, and ActivityLog.
 
-### Tables:
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
 Name | Type | Restrictions / Values | Description | Characteristics | Links
 -- | -- | -- | -- | -- | --
 CustomUser | Model / Table | Extends AbstractUser | Stores user authentication & profile data | username unique, password hashed | Primary key: id
@@ -33,10 +29,6 @@ id | Integer | Auto increment | Unique log ID | Primary key | —
 user | FK to CustomUser | Required | User performing the action | — | —
 action | CharField | Required | Description of action | — | —
 timestamp | DateTime | auto_now_add | When action was performed | — | —
-
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 ## Database Implementation
 
