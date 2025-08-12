@@ -69,13 +69,13 @@ pylint accounts scans
 ## Design Overview
 **Framework:** Django REST Framework
 
-Authentication: JWT (via rest_framework_simplejwt)
+**Authentication:** JWT (via rest_framework_simplejwt)
 
-Authorization: Authenticated users can access only their own scans.
+**Authorization:** Authenticated users can access only their own scans.
 
-API Structure: Follows RESTful design. Each resource is exposed as an endpoint.
+**API Structure:** Follows RESTful design. Each resource is exposed as an endpoint.
 
-Status handling: All scan records have a status field (Pending, Running, Complete).
+**Status handling:** All scan records have a status field (Pending, Running, Complete).
 
 
 ## API Documentation (Swagger)
