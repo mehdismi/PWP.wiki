@@ -1,7 +1,7 @@
 **RESTful API description**
 
-Overview:
-## Network Scanner – API Implementation
+## Overview:
+### Network Scanner – API Implementation
 The Network Scanner project exposes a RESTful API that allows authenticated users to manage and execute Nmap scans through a web-based interface.
 The API is built with Django REST Framework, uses JWT authentication for secure access, and is documented using Swagger UI via drf-spectacular.
 
