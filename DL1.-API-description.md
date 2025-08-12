@@ -79,24 +79,17 @@ POST | /api/v1/scans/{id}/run/ | Run the scan (execute Nmap)
 POST | /api/v1/scans/{id}/cancel/ | Cancel an ongoing scan
 GET | /api/v1/scans/dashboard/summary/ | Get scan statistics summary
 
-Related work
+## Related work
 This project is inspired by existing open-source network scanning tools such as:
 
 Nmap – For actual scanning functionality.
 
-OpenVAS – For structured vulnerability scanning.
 
-Shodan API – For search-based network intelligence.
-
-Unlike these tools, this API integrates authentication, per-user scan management, and a web-based dashboard, making it more suited for personal or small-team use.
-
-Use of AI
+## Use of AI
 During this deliverable, ChatGPT was used to:
 
 Refine API documentation format for clarity.
-
 Suggest best practices for RESTful endpoint naming.
 
-Structure the wiki content according to course requirements.
 
 
