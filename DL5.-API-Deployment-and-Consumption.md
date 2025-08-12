@@ -52,7 +52,6 @@ Axios is used for API calls with JWT token in Authorization header.
 
 - Frontend built with **React**, **Axios**, and **MUI**.
 - Fetches data from Django API and updates state dynamically.
-- All scan actions call backend endpoints over **HTTPS** in production.
 
 Web API Production Deployment
 Deployment architecture – Overview
