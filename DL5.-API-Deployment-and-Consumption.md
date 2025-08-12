@@ -21,7 +21,7 @@ The **React** frontend provides a modern and responsive UI for interacting with 
 - Structured scan results with visualizations.
 - Downloadable scan reports.
 
-Functional requirements
+### Functional requirements
 Use case diagram:
 ```
 [User] ---> (Register / Login) ---> (Create Scan)
@@ -29,6 +29,7 @@ Use case diagram:
 [User] ---> (Access Dashboard) ---> (Download Report)
 ```
 -All actions require JWT-based authentication.
+
 -Only the scan owner can view or modify their scans.
 
 ### Client Design – GUI Layout
