@@ -57,6 +57,7 @@ pytest
 
 ### Linting
 Framework: Pylint
+
 Run Pylint:
 ```
 pylint accounts scans
