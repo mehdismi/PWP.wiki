@@ -34,8 +34,8 @@ Dashboard summary | /api/v1/scans/dashboard/summary/ | Get scan statistics summa
 ### RESTful API Testing
 
 **Frameworks used:**
-- `pytest` and `pytest-django` for functional and unit testing.
-- `coverage` for ensuring endpoint completeness.
+- `pytest` for functional and unit testing.
+
 
 **Main errors resolved through testing:**
 - **Authentication failures:** Fixed missing Bearer token in header for protected endpoints.
