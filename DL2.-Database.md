@@ -73,7 +73,7 @@ You can view the model implementations directly in the repository:
 ChatGPT was used to:
 - Structure the database documentation into the required Wiki format.
 - Suggest clear table column definitions and relationships.
-- Provide a readable schema diagram.
+
 
 
 
