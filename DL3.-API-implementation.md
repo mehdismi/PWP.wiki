@@ -67,7 +67,7 @@ pylint accounts scans
 ![test scans](https://github.com/user-attachments/assets/aedf5704-2ce9-4600-b291-0f87b0df6d3f)
 
 ## Design Overview
-Framework: Django REST Framework
+**Framework:** Django REST Framework
 
 Authentication: JWT (via rest_framework_simplejwt)
 
