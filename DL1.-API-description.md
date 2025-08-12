@@ -56,10 +56,8 @@ POST | /api/v1/accounts/logout/ | Logout the current user
 GET | /api/v1/accounts/activity/ | Get list of user actions
 GET | /api/v1/accounts/profile/{id}/ | View profile of user with ID
 PUT | /api/v1/accounts/profile/{id}/ | Fully update user profile
-PATCH | /api/v1/accounts/profile/{id}/ | Partially update user profile
 DELETE | /api/v1/accounts/profile/{id}/ | Delete the user account
 PUT | /api/v1/accounts/change-password/ | Fully change password
-PATCH | /api/v1/accounts/change-password/ | Partial password change
 
 ### Scan Management API
 
@@ -69,7 +67,6 @@ GET | /api/v1/scans/ | List all scans of current user
 POST | /api/v1/scans/ | Create a new scan
 GET | /api/v1/scans/{id}/ | Retrieve scan details
 PUT | /api/v1/scans/{id}/ | Fully update a scan configuration
-PATCH | /api/v1/scans/{id}/ | Partially update a scan
 DELETE | /api/v1/scans/{id}/ | Delete scan
 POST | /api/v1/scans/{id}/run/ | Run the scan (execute Nmap)
 POST | /api/v1/scans/{id}/cancel/ | Cancel an ongoing scan
