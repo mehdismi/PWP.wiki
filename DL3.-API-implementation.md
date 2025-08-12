@@ -148,4 +148,4 @@ network_scanner/urls.py | Root project routes, token, swagger
 ChatGPT was used to:
 - Structure API resource documentation and align it with course format.
 - Suggest consistent naming for endpoints.
-- Help format Swagger authentication setup.
+
