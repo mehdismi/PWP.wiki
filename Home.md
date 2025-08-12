@@ -3,21 +3,15 @@
 This project is a full-stack web application designed for managing and executing network scans using Nmap. The system enables users to authenticate, configure scanning tasks, launch scans, and view real-time results and summaries all through a secure RESTful API and interactive user interface.
 
 ## Key Features
-User registration and JWT-based authentication
+- User registration and **JWT-based authentication**.
+- Custom scan creation (**host discovery**, **open ports**, **OS detection**).
+- Scan execution using **Nmap**.
+- Scan progress tracking and result storage (**JSON**).
+- Dashboard with visual summaries.
+- User activity logging.
+- Full API documentation with **Swagger** (OpenAPI 3).
+- **PostgreSQL** for persistent data.
 
-Custom scan creation (host discovery, open ports, OS detection)
-
-Scan execution using Nmap
-
-Scan progress tracking and result storage (JSON)
-
-Dashboard with visual summaries
-
-User activity logging
-
-Full API documentation with Swagger (OpenAPI 3)
-
-PostgreSQL for persistent data
 
 
 Component | Stack
