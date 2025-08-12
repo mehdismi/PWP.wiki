@@ -83,10 +83,9 @@ Nmap – For actual scanning functionality.
 
 ## Use of AI
 During this deliverable, ChatGPT was used to:
+- Refine API documentation format for clarity.
+- Suggest best practices for RESTful endpoint naming.
 
-Refine API documentation format for clarity.
-
-Suggest best practices for RESTful endpoint naming.
 
 
 
