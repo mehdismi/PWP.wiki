@@ -40,7 +40,6 @@ Dashboard summary | /api/v1/scans/dashboard/summary/ | Get scan statistics summa
 **Main errors resolved through testing:**
 - **Authentication failures:** Fixed missing Bearer token in header for protected endpoints.
 - **Scan permission issues:** Ensured that users can only access their own scans.
-- **Nmap execution blocking:** Added async execution with `subprocess` and PID tracking.
 - **Swagger auth issues:** Added Bearer token support in OpenAPI schema so endpoints can be tested directly from docs.
 
 ## Testing & Code Quality
