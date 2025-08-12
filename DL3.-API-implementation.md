@@ -122,7 +122,6 @@ network_scanner/urls.py | Root project routes, token, swagger
 
 - Resource-based URIs (plural nouns, lowercase).
 - Stateless interactions – each request contains authentication info; server stores no session.
-- HTTP status codes used consistently (`200`, `201`, `400`, `401`, `403`, `404`).
 - HATEOAS partially implemented via **Swagger UI** navigation.
 - **JSON** is the sole data exchange format.
 
