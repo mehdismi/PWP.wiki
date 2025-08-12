@@ -11,13 +11,13 @@ Register user | /api/v1/accounts/register/ | Create a new user | POST | ✅
 Logout user | /api/v1/accounts/logout/ | Logout and invalidate refresh token | POST | ✅
 User activity log | /api/v1/accounts/activity/ | Retrieve activity history | GET | ✅
 Profile detail | /api/v1/accounts/profile/{id}/ | View user profile | GET | ✅
-Update profile | /api/v1/accounts/profile/{id}/ | Update profile | PUT, PATCH | ✅
+Update profile | /api/v1/accounts/profile/{id}/ | Update profile | PUT | ✅
 Delete user | /api/v1/accounts/profile/{id}/ | Delete user account | DELETE | ✅
-Change password | /api/v1/accounts/change-password/ | Update password | PUT, PATCH | ✅
+Change password | /api/v1/accounts/change-password/ | Update password | PUT | ✅
 Scan list | /api/v1/scans/ | List all scans for current user | GET | ✅
 Create scan | /api/v1/scans/ | Create new scan | POST | ✅
 Scan detail | /api/v1/scans/{id}/ | Retrieve scan details | GET | ✅
-Update scan | /api/v1/scans/{id}/ | Update scan config | PUT, PATCH | ✅
+Update scan | /api/v1/scans/{id}/ | Update scan config | PUT | ✅
 Delete scan | /api/v1/scans/{id}/ | Delete scan | DELETE | ✅
 Run scan | /api/v1/scans/{id}/run/ | Execute Nmap scan | POST | ✅
 Cancel scan | /api/v1/scans/{id}/cancel/ | Cancel ongoing scan | POST | ✅
