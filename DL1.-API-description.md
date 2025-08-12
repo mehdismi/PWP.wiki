@@ -16,22 +16,18 @@ The API is built with Django REST Framework, uses JWT authentication for secure 
 | Code Quality      | `pylint` |
 
 
-Main concepts and relations
-Core entities:
+## Main Concepts and Relations
 
-User – Represents an authenticated account.
+### Core Entities
+- **User** – Represents an authenticated account.
+- **Scan** – Represents a network scan configuration and result.
+- **Dashboard Summary** – Aggregated scan statistics for quick insights.
 
-Scan – Represents a network scan configuration and result.
+### Relations
+- Each **User** can own multiple **Scan** records.
+- A **Scan** has a `status` field (`Pending`, `Running`, `Complete`).
+- **Dashboard Summaries** are generated per user from their scans.
 
-Dashboard Summary – Aggregated scan statistics for quick insights.
-
-Relations:
-
-Each User can own multiple Scan records.
-
-A Scan has a status field (Pending, Running, Complete).
-
-Dashboard summaries are generated per user from their scans.
 
 
 ## API uses
