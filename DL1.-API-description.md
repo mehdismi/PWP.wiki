@@ -35,7 +35,7 @@ Dashboard summaries are generated per user from their scans.
 
 
 ## API uses
-###Authentication & Tokens:
+### Authentication & Tokens:
 All authenticated endpoints require Bearer token in the header.
 ```
 Authorization: Bearer <access_token>
