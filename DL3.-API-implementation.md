@@ -45,7 +45,7 @@ Dashboard summary | /api/v1/scans/dashboard/summary/ | Get scan statistics summa
 
 ## Testing & Code Quality
 ### Testing
-Framework: pytest, pytest-django
+Framework: pytest, Pylint
 
 Run tests:
 ```
