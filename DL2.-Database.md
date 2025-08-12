@@ -6,7 +6,7 @@ The design follows a relational schema with three main tables: CustomUser, Scan,
 ### CustomUser:
 
 Name | Type | Restrictions / Values | Description | Characteristics |
--- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- |
 id | Integer | Auto increment | Unique user ID | Primary key | 
 username | CharField | Required, Unique | Login username | Used for authentication | 
 password | CharField | Required | Encrypted password | Stored as Django hash | 
@@ -17,7 +17,7 @@ email | EmailField | Optional | User email | Can be used for communication |
 
 ### Scan:
 Name | Type | Restrictions / Values | Description | Characteristics |
--- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | 
 id | Integer | Auto increment | Unique scan ID | Primary key | 
 user | ForeignKey | FK → CustomUser | Owner of the scan | on_delete=CASCADE | Links to CustomUser
 name | CharField | Required, max 255 | Title of the scan | — | 
@@ -33,7 +33,7 @@ pid | Integer | Optional | Process ID of scan execution | Can be null or blank |
 
 ### ActivityLog:
 Name | Type | Restrictions / Values | Description | Characteristics |
--- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | 
 id | Integer | Auto increment | Unique log ID | Primary key | 
 user | ForeignKey | FK → CustomUser | User performing the action | on_delete=CASCADE | Links to CustomUser
 action | CharField | Required, max 255 | Description of the action | — | 
