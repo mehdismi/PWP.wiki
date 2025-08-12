@@ -3,32 +3,42 @@
 The Network Scanner uses PostgreSQL as its database, managed via Django ORM.
 The design follows a relational schema with three main tables: CustomUser, Scan, and ActivityLog.
 
+### CustomUser:
+
 Name | Type | Restrictions / Values | Description | Characteristics | Links
 -- | -- | -- | -- | -- | --
-CustomUser | Model / Table | Extends AbstractUser | Stores user authentication & profile data | username unique, password hashed | Primary key: id
 id | Integer | Auto increment | Unique user ID | Primary key | —
-username | CharField | Unique | Login username | Unique | —
-first_name | CharField | Optional | User’s first name | — | —
-last_name | CharField | Optional | User’s last name | — | —
-password | CharField | Encrypted | Stored as Django hash | — | —
-Scan | Model / Table | — | Stores scan configuration & results | — | Foreign key to CustomUser
+username | CharField | Required, Unique | Login username | Used for authentication | —
+password | CharField | Required | Encrypted password | Stored as Django hash | —
+first_name | CharField | Optional, max 150 | User’s first name | — | —
+last_name | CharField | Optional, max 150 | User’s last name | — | —
+email | EmailField | Optional | User email | Can be used for communication | —
+
+
+### Scan:
+Name | Type | Restrictions / Values | Description | Characteristics | Links
+-- | -- | -- | -- | -- | --
 id | Integer | Auto increment | Unique scan ID | Primary key | —
-user | FK to CustomUser | Required | Owner of the scan | — | Links to CustomUser
-name | CharField | Required | Title of the scan | — | —
-description | TextField | Optional | Description of the scan | — | —
-target | CharField | Required | Target IP / range / domain | — | —
-scan_type | ChoiceField | host_discovery, open_ports | Type of scan to run | — | —
-status | CharField | pending, running, complete | Current scan status | — | —
-result | JSONField | — | Parsed Nmap results | — | —
-created_at | DateTime | auto_now_add | Scan creation timestamp | — | —
-updated_at | DateTime | auto_now | Last update timestamp | — | —
-progress | IntegerField | 0–100 | Scan progress percentage | — | —
-pid | IntegerField | Nullable | Process ID of running scan | — | —
-ActivityLog | Model / Table | — | Records user actions | — | Foreign key to CustomUser
+user | ForeignKey | FK → CustomUser | Owner of the scan | on_delete=CASCADE | Links to CustomUser
+name | CharField | Required, max 255 | Title of the scan | — | —
+description | TextField | Optional | Additional scan description | — | —
+target | CharField | Required, max 255 | Target IP / range / domain | — | —
+scan_type | CharField | Choices: host_discovery, open_ports, os_services | Type of scan to perform | — | —
+status | CharField | Choices: pending, running, completed, failed | Current scan status | Default = pending | —
+result | JSONField | Optional | Parsed Nmap scan results | Can be null or blank | —
+created_at | DateTime | auto_now_add | Timestamp of scan creation | — | —
+updated_at | DateTime | auto_now | Last modification timestamp | — | —
+progress | Integer | Default=0 | Scan progress percentage (0–100) | — | —
+pid | Integer | Optional | Process ID of scan execution | Can be null or blank | —
+
+### ActivityLog:
+Name | Type | Restrictions / Values | Description | Characteristics | Links
+-- | -- | -- | -- | -- | --
 id | Integer | Auto increment | Unique log ID | Primary key | —
-user | FK to CustomUser | Required | User performing the action | — | —
-action | CharField | Required | Description of action | — | —
-timestamp | DateTime | auto_now_add | When action was performed | — | —
+user | ForeignKey | FK → CustomUser | User performing the action | on_delete=CASCADE | Links to CustomUser
+action | CharField | Required, max 255 | Description of the action | — | —
+timestamp | DateTime | auto_now_add | When the action occurred | — | —
+
 
 ## Database Implementation
 
