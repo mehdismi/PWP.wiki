@@ -44,7 +44,7 @@ Dashboard summary | /api/v1/scans/dashboard/summary/ | Get scan statistics summa
 
 ## Testing & Code Quality
 ### Testing
-Framework: pytest, Pylint
+Framework: pytest
 
 Run tests:
 ```
@@ -56,6 +56,7 @@ pytest
 
 
 ### Linting
+Framework: Pylint
 Run Pylint:
 ```
 pylint accounts scans
