@@ -34,13 +34,13 @@ A Scan has a status field (Pending, Running, Complete).
 Dashboard summaries are generated per user from their scans.
 
 
-**API uses**
-## Authentication & Tokens
+## API uses
+###Authentication & Tokens:
 All authenticated endpoints require Bearer token in the header.
 ```
 Authorization: Bearer <access_token>
 ```
-## Authentication Endpoints
+### Authentication Endpoints
 
 | Method | Endpoint                 | Description                         |
 | ------ | ------------------------ | ----------------------------------- |
@@ -51,7 +51,7 @@ Authorization: Bearer <access_token>
 
 
 
-Account Management
+### Account Management
 
 Method | Endpoint | Description
 -- | -- | --
@@ -65,7 +65,7 @@ DELETE | /api/v1/accounts/profile/{id}/ | Delete the user account
 PUT | /api/v1/accounts/change-password/ | Fully change password
 PATCH | /api/v1/accounts/change-password/ | Partial password change
 
-## Scan Management API
+### Scan Management API
 
 Method | Endpoint | Description
 -- | -- | --
