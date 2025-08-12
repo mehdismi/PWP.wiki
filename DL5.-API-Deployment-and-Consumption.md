@@ -1,7 +1,7 @@
 ## API Deployment and Consumption
 ## RESTful Client
 
-### Client Application Description – Overview
+### Overview
 The **Network Scanner** web app is a full-stack system for authenticated network scanning using **Nmap**.  
 The **React** frontend provides a modern and responsive UI for interacting with the **Django REST API** backend.
 
