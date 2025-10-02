@@ -50,9 +50,10 @@ Run tests:
 ```
 pytest
 ```
-![test1](https://github.com/user-attachments/assets/7a6dab7f-78f5-4630-9136-98764fe7fcf2)
-![test2](https://github.com/user-attachments/assets/84142978-c50c-4503-9c8b-d307a8555cb3)
-![test3](https://github.com/user-attachments/assets/918a67fd-5422-4a19-b437-18df44946f93)
+
+![test1](https://github.com/user-attachments/assets/b4ffd8fc-8486-4284-9673-b54a27b3d177)
+![test2](https://github.com/user-attachments/assets/ca8851ce-c71d-4b63-9801-7f436c9881b1)
+
 
 
 ### Linting
