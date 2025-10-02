@@ -48,7 +48,9 @@ Framework: pytest
 
 Run tests:
 ```
-pytest
+pytest -q --cov=scans --cov-report=term-missing
+pytest -q --cov=accounts --cov-report=term-missing
+
 ```
 
 ![test1](https://github.com/user-attachments/assets/b4ffd8fc-8486-4284-9673-b54a27b3d177)
